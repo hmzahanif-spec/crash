@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crash Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Crash Game Demo</h1>
+<div id="game">
+    <div id="multiplier">Multiplier: 1.00x</div>
+    <input type="number" id="bet" placeholder="Enter bet" min="1" value="10">
+    <button id="cashout">Cash Out</button>
+    <div id="status"></div>
+</div>
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+</body>
+</html>
